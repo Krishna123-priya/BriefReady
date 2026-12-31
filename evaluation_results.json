@@ -1,0 +1,124 @@
+{
+    "summary": {
+        "matched": 44,
+        "correct": 35,
+        "unmatched_predictions": 8,
+        "missing_missed": 65,
+        "missing_extra": 13,
+        "unmatched_gold": 8,
+        "incorrect": 9
+    },
+    "label_counts": {
+        "gold_Confirmed": 29,
+        "pred_Confirmed": 32,
+        "gold_Unclear": 15,
+        "pred_Unclear": 12
+    },
+    "requests": [
+        {
+            "request_id": "BR003",
+            "extraction_source": "llm",
+            "predicted_requirements": 5,
+            "gold_requirements": 8,
+            "contradictions_found": 0
+        },
+        {
+            "request_id": "BR006",
+            "extraction_source": "llm",
+            "predicted_requirements": 7,
+            "gold_requirements": 8,
+            "contradictions_found": 0
+        },
+        {
+            "request_id": "BR011",
+            "extraction_source": "llm",
+            "predicted_requirements": 3,
+            "gold_requirements": 7,
+            "contradictions_found": 0
+        },
+        {
+            "request_id": "BR014",
+            "extraction_source": "llm",
+            "predicted_requirements": 3,
+            "gold_requirements": 7,
+            "contradictions_found": 0
+        },
+        {
+            "request_id": "BR019",
+            "extraction_source": "llm",
+            "predicted_requirements": 6,
+            "gold_requirements": 9,
+            "contradictions_found": 0
+        },
+        {
+            "request_id": "BR022",
+            "extraction_source": "llm",
+            "predicted_requirements": 4,
+            "gold_requirements": 8,
+            "contradictions_found": 0
+        },
+        {
+            "request_id": "BR025",
+            "extraction_source": "llm",
+            "predicted_requirements": 2,
+            "gold_requirements": 7,
+            "contradictions_found": 0
+        },
+        {
+            "request_id": "BR028",
+            "extraction_source": "llm",
+            "predicted_requirements": 2,
+            "gold_requirements": 7,
+            "contradictions_found": 0
+        },
+        {
+            "request_id": "BR031",
+            "extraction_source": "llm",
+            "predicted_requirements": 3,
+            "gold_requirements": 9,
+            "contradictions_found": 0
+        },
+        {
+            "request_id": "BR034",
+            "extraction_source": "llm",
+            "predicted_requirements": 2,
+            "gold_requirements": 7,
+            "contradictions_found": 0
+        },
+        {
+            "request_id": "BR037",
+            "extraction_source": "llm",
+            "predicted_requirements": 1,
+            "gold_requirements": 7,
+            "contradictions_found": 0
+        },
+        {
+            "request_id": "BR040",
+            "extraction_source": "llm",
+            "predicted_requirements": 1,
+            "gold_requirements": 7,
+            "contradictions_found": 0
+        },
+        {
+            "request_id": "BR043",
+            "extraction_source": "llm",
+            "predicted_requirements": 7,
+            "gold_requirements": 12,
+            "contradictions_found": 0
+        },
+        {
+            "request_id": "BR048",
+            "extraction_source": "llm",
+            "predicted_requirements": 2,
+            "gold_requirements": 6,
+            "contradictions_found": 0
+        },
+        {
+            "request_id": "BR050",
+            "extraction_source": "llm",
+            "predicted_requirements": 4,
+            "gold_requirements": 8,
+            "contradictions_found": 0
+        }
+    ]
+}
