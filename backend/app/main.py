@@ -17,6 +17,7 @@ app.add_middleware(
     "http://localhost:5173",
     "https://brief-ready-81osk57s7-krishna-0565.vercel.app",
     "https://brief-ready-phi-nine.vercel.app",
+    "https://brief-ready-o3gr2deio-krishna-0565.vercel.app",
     ],
     allow_credentials=True,
     allow_methods=["*"],
