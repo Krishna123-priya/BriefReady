@@ -14,8 +14,9 @@ app = FastAPI(
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
-        "http://localhost:5173",
-        "https://brief-ready-phi-nine.vercel.app",
+    "http://localhost:5173",
+    "https://brief-ready-81osk57s7-krishna-0565.vercel.app",
+    "https://brief-ready-phi-nine.vercel.app",
     ],
     allow_credentials=True,
     allow_methods=["*"],
